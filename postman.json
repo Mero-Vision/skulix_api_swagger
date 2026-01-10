@@ -843,7 +843,8 @@
 											"pm.environment.set('refresh_token', response.data.refresh_token)"
 										],
 										"type": "text/javascript",
-										"packages": {}
+										"packages": {},
+										"requests": {}
 									}
 								}
 							],
@@ -866,7 +867,7 @@
 										},
 										{
 											"key": "password",
-											"value": "12345",
+											"value": "Password",
 											"type": "text"
 										}
 									]
@@ -17219,6 +17220,728 @@
 							"response": []
 						}
 					]
+				},
+				{
+					"name": "Accounting",
+					"item": [
+						{
+							"name": "Supplier",
+							"item": [
+								{
+									"name": "store supplier data",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "{{token}}",
+													"type": "string"
+												}
+											]
+										},
+										"method": "POST",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text"
+											},
+											{
+												"key": "school-id",
+												"value": "1",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "formdata",
+											"formdata": [
+												{
+													"key": "name",
+													"value": "Sikshya Mart Pvt. Ltd",
+													"type": "text"
+												},
+												{
+													"key": "phone",
+													"value": "",
+													"type": "text"
+												},
+												{
+													"key": "email",
+													"value": "",
+													"type": "text"
+												},
+												{
+													"key": "address",
+													"value": "",
+													"type": "text"
+												},
+												{
+													"key": "vat_pan_number",
+													"value": "",
+													"type": "text"
+												}
+											]
+										},
+										"url": {
+											"raw": "{{url}}/api/admin/accounting/suppliers",
+											"host": [
+												"{{url}}"
+											],
+											"path": [
+												"api",
+												"admin",
+												"accounting",
+												"suppliers"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "update supplier",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "{{token}}",
+													"type": "string"
+												}
+											]
+										},
+										"method": "POST",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text"
+											},
+											{
+												"key": "school-id",
+												"value": "1",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "formdata",
+											"formdata": [
+												{
+													"key": "name",
+													"value": "Sikshya Mart Pvt. Ltd",
+													"type": "text"
+												},
+												{
+													"key": "phone",
+													"value": "",
+													"type": "text"
+												},
+												{
+													"key": "email",
+													"value": "",
+													"type": "text"
+												},
+												{
+													"key": "address",
+													"value": "",
+													"type": "text"
+												},
+												{
+													"key": "vat_pan_number",
+													"value": "",
+													"type": "text"
+												},
+												{
+													"key": "_method",
+													"value": "PUT",
+													"type": "text"
+												}
+											]
+										},
+										"url": {
+											"raw": "{{url}}/api/admin/accounting/suppliers/{id}",
+											"host": [
+												"{{url}}"
+											],
+											"path": [
+												"api",
+												"admin",
+												"accounting",
+												"suppliers",
+												"{id}"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "show all supplier list",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "{{token}}",
+													"type": "string"
+												}
+											]
+										},
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text"
+											},
+											{
+												"key": "school-id",
+												"value": "1",
+												"type": "text"
+											}
+										],
+										"url": {
+											"raw": "{{url}}/api/admin/accounting/suppliers",
+											"host": [
+												"{{url}}"
+											],
+											"path": [
+												"api",
+												"admin",
+												"accounting",
+												"suppliers"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "show single supplier data",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "{{token}}",
+													"type": "string"
+												}
+											]
+										},
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text"
+											},
+											{
+												"key": "school-id",
+												"value": "1",
+												"type": "text"
+											}
+										],
+										"url": {
+											"raw": "{{url}}/api/admin/accounting/suppliers/{id}",
+											"host": [
+												"{{url}}"
+											],
+											"path": [
+												"api",
+												"admin",
+												"accounting",
+												"suppliers",
+												"{id}"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "delete supplier",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "{{token}}",
+													"type": "string"
+												}
+											]
+										},
+										"method": "DELETE",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text"
+											},
+											{
+												"key": "school-id",
+												"value": "1",
+												"type": "text"
+											}
+										],
+										"url": {
+											"raw": "{{url}}/api/admin/accounting/suppliers/{id}",
+											"host": [
+												"{{url}}"
+											],
+											"path": [
+												"api",
+												"admin",
+												"accounting",
+												"suppliers",
+												"{id}"
+											]
+										}
+									},
+									"response": []
+								}
+							]
+						},
+						{
+							"name": "Cash Bank Account",
+							"item": [
+								{
+									"name": "store cash bank account data",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "{{token}}",
+													"type": "string"
+												}
+											]
+										},
+										"method": "POST",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text"
+											},
+											{
+												"key": "school-id",
+												"value": "1",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "formdata",
+											"formdata": [
+												{
+													"key": "name",
+													"value": "Nabil Bank",
+													"type": "text"
+												},
+												{
+													"key": "type",
+													"value": "cash,bank",
+													"type": "text"
+												},
+												{
+													"key": "bank_name",
+													"value": "Nabil Bank",
+													"type": "text"
+												},
+												{
+													"key": "branch_name",
+													"value": "KTM",
+													"type": "text"
+												},
+												{
+													"key": "account_name",
+													"value": "Hancie Phago",
+													"type": "text"
+												},
+												{
+													"key": "account_number",
+													"value": "3454365456",
+													"type": "text"
+												},
+												{
+													"key": "account_type",
+													"value": "saving,current",
+													"type": "text"
+												},
+												{
+													"key": "swift_code",
+													"value": "",
+													"type": "text"
+												},
+												{
+													"key": "opening_balance",
+													"value": "500",
+													"type": "text"
+												},
+												{
+													"key": "opening_balance_date",
+													"value": "2026-01-20",
+													"type": "text"
+												},
+												{
+													"key": "is_active",
+													"value": "1",
+													"type": "text"
+												}
+											]
+										},
+										"url": {
+											"raw": "{{url}}/api/admin/accounting/cash-bank-accounts",
+											"host": [
+												"{{url}}"
+											],
+											"path": [
+												"api",
+												"admin",
+												"accounting",
+												"cash-bank-accounts"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "update cash bank account",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "{{token}}",
+													"type": "string"
+												}
+											]
+										},
+										"method": "POST",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text"
+											},
+											{
+												"key": "school-id",
+												"value": "1",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "formdata",
+											"formdata": [
+												{
+													"key": "name",
+													"value": "Nabil Bank",
+													"type": "text"
+												},
+												{
+													"key": "bank_name",
+													"value": "Nabil Bank",
+													"type": "text"
+												},
+												{
+													"key": "branch_name",
+													"value": "KTM",
+													"type": "text"
+												},
+												{
+													"key": "account_name",
+													"value": "Hancie Phago",
+													"type": "text"
+												},
+												{
+													"key": "account_number",
+													"value": "3454365456",
+													"type": "text"
+												},
+												{
+													"key": "account_type",
+													"value": "saving",
+													"type": "text"
+												},
+												{
+													"key": "swift_code",
+													"value": "",
+													"type": "text"
+												},
+												{
+													"key": "opening_balance",
+													"value": "500",
+													"type": "text"
+												},
+												{
+													"key": "opening_balance_date",
+													"value": "2026-01-20",
+													"type": "text"
+												},
+												{
+													"key": "is_active",
+													"value": "1",
+													"type": "text"
+												},
+												{
+													"key": "_method",
+													"value": "PUT",
+													"type": "text"
+												}
+											]
+										},
+										"url": {
+											"raw": "{{url}}/api/admin/accounting/cash-bank-accounts/{id}",
+											"host": [
+												"{{url}}"
+											],
+											"path": [
+												"api",
+												"admin",
+												"accounting",
+												"cash-bank-accounts",
+												"{id}"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "show all cash bank accounts",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "{{token}}",
+													"type": "string"
+												}
+											]
+										},
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text"
+											},
+											{
+												"key": "school-id",
+												"value": "1",
+												"type": "text"
+											}
+										],
+										"url": {
+											"raw": "{{url}}/api/admin/accounting/cash-bank-accounts?search_keyword=Nabil Bank&type=bank",
+											"host": [
+												"{{url}}"
+											],
+											"path": [
+												"api",
+												"admin",
+												"accounting",
+												"cash-bank-accounts"
+											],
+											"query": [
+												{
+													"key": "search_keyword",
+													"value": "Nabil Bank"
+												},
+												{
+													"key": "type",
+													"value": "bank"
+												}
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "delete cash bank account",
+									"request": {
+										"method": "DELETE",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text"
+											}
+										],
+										"url": {
+											"raw": "{{url}}/api/admin/accounting/cash-bank-accounts/{id}",
+											"host": [
+												"{{url}}"
+											],
+											"path": [
+												"api",
+												"admin",
+												"accounting",
+												"cash-bank-accounts",
+												"{id}"
+											]
+										}
+									},
+									"response": []
+								}
+							]
+						},
+						{
+							"name": "Financial Expenses",
+							"item": [
+								{
+									"name": "store financial expenses",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "{{token}}",
+													"type": "string"
+												}
+											]
+										},
+										"method": "POST",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text"
+											},
+											{
+												"key": "school-id",
+												"value": "1",
+												"type": "text"
+											},
+											{
+												"key": "academic-session-id",
+												"value": "1",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n  \r\n  \"supplier_id\": 1,\r\n  \"cash_bank_account_id\": 1,\r\n  \"expense_date_bs\": \"2082-09-25\",\r\n  \"expense_date_ad\": \"2026-01-09\",\r\n  \"reference_no\": \"EXP-2026-001\",\r\n  \"is_credit\": false,\r\n  \"sub_total\": 1000,\r\n  \"non_taxable_total\": 0,\r\n  \"taxable_total\": 1000,\r\n  \"vat_amount\": 130,\r\n  \"grand_total\": 1130,\r\n  \"note\": \"Office stationery purchase\",\r\n\r\n  \"items\": [\r\n    {\r\n      \"particulars\": \"A4 Paper (Bundle)\",\r\n      \"expense_account_id\": 12,\r\n      \"amount\": 1000,\r\n      \"tax_rate\": 13,\r\n      \"tax_amount\": 130,\r\n      \"total\": 1130\r\n    }\r\n  ]\r\n}\r\n",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{url}}/api/admin/accounting/financial-expenses",
+											"host": [
+												"{{url}}"
+											],
+											"path": [
+												"api",
+												"admin",
+												"accounting",
+												"financial-expenses"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "show financial expenses all",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "{{token}}",
+													"type": "string"
+												}
+											]
+										},
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text"
+											},
+											{
+												"key": "school-id",
+												"value": "1",
+												"type": "text"
+											},
+											{
+												"key": "academic-session-id",
+												"value": "1",
+												"type": "text"
+											}
+										],
+										"url": {
+											"raw": "{{url}}/api/admin/accounting/financial-expenses",
+											"host": [
+												"{{url}}"
+											],
+											"path": [
+												"api",
+												"admin",
+												"accounting",
+												"financial-expenses"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "show single financial data",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "{{token}}",
+													"type": "string"
+												}
+											]
+										},
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text"
+											},
+											{
+												"key": "school-id",
+												"value": "1",
+												"type": "text"
+											},
+											{
+												"key": "academic-session-id",
+												"value": "1",
+												"type": "text"
+											}
+										],
+										"url": {
+											"raw": "{{url}}/api/admin/accounting/financial-expenses/{id}",
+											"host": [
+												"{{url}}"
+											],
+											"path": [
+												"api",
+												"admin",
+												"accounting",
+												"financial-expenses",
+												"{id}"
+											]
+										}
+									},
+									"response": []
+								}
+							]
+						}
+					]
 				}
 			]
 		},
@@ -19157,6 +19880,34 @@
 										"teacher",
 										"gallery",
 										"{id}"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Website",
+			"item": [
+				{
+					"name": "Site Settings",
+					"item": [
+						{
+							"name": "show site settings",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{url}}/api/site-settings",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"site-settings"
 									]
 								}
 							},

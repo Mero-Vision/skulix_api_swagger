@@ -112,6 +112,10 @@ tags:
   - name: Admin > Academic > Exam Result
   - name: Admin > Academic > Exam Result Publish
   - name: Admin > Student Leave Request
+  - name: Admin > Accounting
+  - name: Admin > Accounting > Supplier
+  - name: Admin > Accounting > Cash Bank Account
+  - name: Admin > Accounting > Financial Expenses
   - name: Student
   - name: Student > Auth
   - name: Student > Student
@@ -134,6 +138,8 @@ tags:
   - name: Teacher > Student Attendance
   - name: Teacher > Teacher Routine
   - name: Teacher > Gallery
+  - name: Website
+  - name: Website > Site Settings
 paths:
   /api/superadmin/login:
     post:
@@ -604,8 +610,8 @@ paths:
                   type: string
                   example: hanciephago@gmail.com
                 password:
-                  type: integer
-                  example: '12345'
+                  type: string
+                  example: Password
       parameters:
         - name: Accept
           in: header
@@ -10937,6 +10943,462 @@ paths:
           description: Successful response
           content:
             application/json: {}
+  /api/admin/accounting/suppliers:
+    post:
+      tags:
+        - Admin > Accounting > Supplier
+      summary: store supplier data
+      requestBody:
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+                  example: Sikshya Mart Pvt. Ltd
+                phone:
+                  type: string
+                email:
+                  type: string
+                address:
+                  type: string
+                vat_pan_number:
+                  type: string
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: Accept
+          in: header
+          schema:
+            type: string
+          example: application/json
+        - name: school-id
+          in: header
+          schema:
+            type: integer
+          example: '1'
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json: {}
+    get:
+      tags:
+        - Admin > Accounting > Supplier
+      summary: show all supplier list
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: Accept
+          in: header
+          schema:
+            type: string
+          example: application/json
+        - name: school-id
+          in: header
+          schema:
+            type: integer
+          example: '1'
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json: {}
+  /api/admin/accounting/suppliers/{id}:
+    post:
+      tags:
+        - Admin > Accounting > Supplier
+      summary: update supplier
+      requestBody:
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+                  example: Sikshya Mart Pvt. Ltd
+                phone:
+                  type: string
+                email:
+                  type: string
+                address:
+                  type: string
+                vat_pan_number:
+                  type: string
+                _method:
+                  type: string
+                  example: PUT
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: Accept
+          in: header
+          schema:
+            type: string
+          example: application/json
+        - name: school-id
+          in: header
+          schema:
+            type: integer
+          example: '1'
+        - name: id
+          in: path
+          schema:
+            type: string
+          required: true
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json: {}
+    get:
+      tags:
+        - Admin > Accounting > Supplier
+      summary: show single supplier data
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: Accept
+          in: header
+          schema:
+            type: string
+          example: application/json
+        - name: school-id
+          in: header
+          schema:
+            type: integer
+          example: '1'
+        - name: id
+          in: path
+          schema:
+            type: string
+          required: true
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json: {}
+    delete:
+      tags:
+        - Admin > Accounting > Supplier
+      summary: delete supplier
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: Accept
+          in: header
+          schema:
+            type: string
+          example: application/json
+        - name: school-id
+          in: header
+          schema:
+            type: integer
+          example: '1'
+        - name: id
+          in: path
+          schema:
+            type: string
+          required: true
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json: {}
+  /api/admin/accounting/cash-bank-accounts:
+    post:
+      tags:
+        - Admin > Accounting > Cash Bank Account
+      summary: store cash bank account data
+      requestBody:
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+                  example: Nabil Bank
+                type:
+                  type: string
+                  example: cash,bank
+                bank_name:
+                  type: string
+                  example: Nabil Bank
+                branch_name:
+                  type: string
+                  example: KTM
+                account_name:
+                  type: string
+                  example: Hancie Phago
+                account_number:
+                  type: integer
+                  example: '3454365456'
+                account_type:
+                  type: string
+                  example: saving,current
+                swift_code:
+                  type: string
+                opening_balance:
+                  type: integer
+                  example: '500'
+                opening_balance_date:
+                  type: string
+                  example: '2026-01-20'
+                is_active:
+                  type: integer
+                  example: '1'
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: Accept
+          in: header
+          schema:
+            type: string
+          example: application/json
+        - name: school-id
+          in: header
+          schema:
+            type: integer
+          example: '1'
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json: {}
+    get:
+      tags:
+        - Admin > Accounting > Cash Bank Account
+      summary: show all cash bank accounts
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: Accept
+          in: header
+          schema:
+            type: string
+          example: application/json
+        - name: school-id
+          in: header
+          schema:
+            type: integer
+          example: '1'
+        - name: search_keyword
+          in: query
+          schema:
+            type: string
+          example: Nabil Bank
+        - name: type
+          in: query
+          schema:
+            type: string
+          example: bank
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json: {}
+  /api/admin/accounting/cash-bank-accounts/{id}:
+    post:
+      tags:
+        - Admin > Accounting > Cash Bank Account
+      summary: update cash bank account
+      requestBody:
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+                  example: Nabil Bank
+                bank_name:
+                  type: string
+                  example: Nabil Bank
+                branch_name:
+                  type: string
+                  example: KTM
+                account_name:
+                  type: string
+                  example: Hancie Phago
+                account_number:
+                  type: integer
+                  example: '3454365456'
+                account_type:
+                  type: string
+                  example: saving
+                swift_code:
+                  type: string
+                opening_balance:
+                  type: integer
+                  example: '500'
+                opening_balance_date:
+                  type: string
+                  example: '2026-01-20'
+                is_active:
+                  type: integer
+                  example: '1'
+                _method:
+                  type: string
+                  example: PUT
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: Accept
+          in: header
+          schema:
+            type: string
+          example: application/json
+        - name: school-id
+          in: header
+          schema:
+            type: integer
+          example: '1'
+        - name: id
+          in: path
+          schema:
+            type: string
+          required: true
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json: {}
+    delete:
+      tags:
+        - Admin > Accounting > Cash Bank Account
+      summary: delete cash bank account
+      parameters:
+        - name: Accept
+          in: header
+          schema:
+            type: string
+          example: application/json
+        - name: id
+          in: path
+          schema:
+            type: string
+          required: true
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json: {}
+  /api/admin/accounting/financial-expenses:
+    post:
+      tags:
+        - Admin > Accounting > Financial Expenses
+      summary: store financial expenses
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              example:
+                supplier_id: 1
+                cash_bank_account_id: 1
+                expense_date_bs: '2082-09-25'
+                expense_date_ad: '2026-01-09'
+                reference_no: EXP-2026-001
+                is_credit: false
+                sub_total: 1000
+                non_taxable_total: 0
+                taxable_total: 1000
+                vat_amount: 130
+                grand_total: 1130
+                note: Office stationery purchase
+                items:
+                  - particulars: A4 Paper (Bundle)
+                    expense_account_id: 12
+                    amount: 1000
+                    tax_rate: 13
+                    tax_amount: 130
+                    total: 1130
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: Accept
+          in: header
+          schema:
+            type: string
+          example: application/json
+        - name: school-id
+          in: header
+          schema:
+            type: integer
+          example: '1'
+        - name: academic-session-id
+          in: header
+          schema:
+            type: integer
+          example: '1'
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json: {}
+    get:
+      tags:
+        - Admin > Accounting > Financial Expenses
+      summary: show financial expenses all
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: Accept
+          in: header
+          schema:
+            type: string
+          example: application/json
+        - name: school-id
+          in: header
+          schema:
+            type: integer
+          example: '1'
+        - name: academic-session-id
+          in: header
+          schema:
+            type: integer
+          example: '1'
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json: {}
+  /api/admin/accounting/financial-expenses/{id}:
+    get:
+      tags:
+        - Admin > Accounting > Financial Expenses
+      summary: show single financial data
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: Accept
+          in: header
+          schema:
+            type: string
+          example: application/json
+        - name: school-id
+          in: header
+          schema:
+            type: integer
+          example: '1'
+        - name: academic-session-id
+          in: header
+          schema:
+            type: integer
+          example: '1'
+        - name: id
+          in: path
+          schema:
+            type: string
+          required: true
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json: {}
   /api/student/login:
     post:
       tags:
@@ -12288,6 +12750,16 @@ paths:
           schema:
             type: string
           required: true
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json: {}
+  /api/site-settings:
+    get:
+      tags:
+        - Website > Site Settings
+      summary: show site settings
       responses:
         '200':
           description: Successful response
