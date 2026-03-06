@@ -116,6 +116,7 @@ tags:
   - name: Admin > Accounting > Supplier
   - name: Admin > Accounting > Cash Bank Account
   - name: Admin > Accounting > Financial Expenses
+  - name: Admin > Student Due Payment
   - name: Student
   - name: Student > Auth
   - name: Student > Student
@@ -531,7 +532,7 @@ paths:
             text/plain:
               schema:
                 type: string
-              example: "PK\x03\x04-\0\b\b\0\0\x10�\x0F[\0\0\0\0��������?\0\x18\0F__Laravel Projects_skulix_api_storage_app/public_6/Image-1.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0media/Image-1.jpgPK\a\b\x0E)6�\x11\0\0\0\0\0\0\0\x11\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10�\x0F[\0\0\0\0��������@\0\x18\0F__Laravel Projects_skulix_api_storage_app/public_11/Image-2.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0media/Image-2.jpgPK\a\b�S��\x11\0\0\0\0\0\0\0\x11\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10�\x0F[\0\0\0\0��������?\0\x18\0F__Laravel Projects_skulix_api_storage_app/public_9/Image-9.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0media/Image-9.jpgPK\a\b�bF�\x11\0\0\0\0\0\0\0\x11\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10�\x0F[\0\0\0\0��������5\0\x18\0F__Laravel Projects_skulix_api_storage_app_.gitignore\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\.gitignorePK\a\b=a�5\x13\0\0\0\0\0\0\0\x13\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10�\x0F[\0\0\0\0��������=\0\x18\0F__Laravel Projects_skulix_api_storage_app_private_.gitignore\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\private\\.gitignorePK\a\b��L*\e\0\0\0\0\0\0\0\e\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10�\x0F[\0\0\0\0��������@\0\x18\0F__Laravel Projects_skulix_api_storage_app_public_10_Image-2.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\public\\10\\Image-2.jpgPK\a\b\0b�i\x1E\0\0\0\0\0\0\0\x1E\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10�\x0F[\0\0\0\0��������@\0\x18\0F__Laravel Projects_skulix_api_storage_app_public_11_Image-2.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\public\\11\\Image-2.jpgPK\a\b��|�\x1E\0\0\0\0\0\0\0\x1E\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10�\x0F[\0\0\0\0��������?\0\x18\0F__Laravel Projects_skulix_api_storage_app_public_2_Image-1.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\public\\2\\Image-1.jpgPK\a\b��2E\x1D\0\0\0\0\0\0\0\x1D\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10�\x0F[\0\0\0\0��������?\0\x18\0F__Laravel Projects_skulix_api_storage_app_public_3_Image-2.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\public\\3\\Image-2.jpgPK\a\b�\0\x04�\x1D\0\0\0\0\0\0\0\x1D\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10�\x0F[\0\0\0\0��������?\0\x18\0F__Laravel Projects_skulix_api_storage_app_public_4_Image-1.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\public\\4\\Image-1.jpgPK\a\bt|��\x1D\0\0\0\0\0\0\0\x1D\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10�\x0F[\0\0\0\0��������?\0\x18\0F__Laravel Projects_skulix_api_storage_app_public_5_Image-2.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\public\\5\\Image-2.jpgPK\a\b!��\x7F\x1D\0\0\0\0\0\0\0\x1D\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10�\x0F[\0\0\0\0��������?\0\x18\0F__Laravel Projects_skulix_api_storage_app_public_6_Image-1.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\public\\6\\Image-1.jpgPK\a\b?ɋ�\x1D\0\0\0\0\0\0\0\x1D\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10�\x0F[\0\0\0\0��������?\0\x18\0F__Laravel Projects_skulix_api_storage_app_public_7_Image-2.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\public\\7\\Image-2.jpgPK\a\bjj�\x1F\x1D\0\0\0\0\0\0\0\x1D\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10�\x0F[\0\0\0\0��������?\0\x18\0F__Laravel Projects_skulix_api_storage_app_public_8_Image-9.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\public\\8\\Image-9.jpgPK\a\bN�\x1DO\x1D\0\0\0\0\0\0\0\x1D\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10�\x0F[\0\0\0\0��������?\0\x18\0F__Laravel Projects_skulix_api_storage_app_public_9_Image-9.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\public\\9\\Image-9.jpgPK\a\b�W��\x1D\0\0\0\0\0\0\0\x1D\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10�\x0F[\0\0\0\0��������]\0\x18\0F__Laravel Projects_skulix_api_storage_app_public_backup_skulix_backup_db_20250815_232921.sql\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\public\\backup\\skulix_backup_db_20250815_232921.sqlPK\a\bS\x14�\x05;\0\0\0\0\0\0\0;\0\0\0\0\0\0\0PK\x01\x02\x03\x06-\0\b\b\0\0\x10�\x0F[\x0E)6�\x11\0\0\0\x11\0\0\0?\0\0\0\0\0\0\0\0\0 \0\0\0\0\0\0\0F__Laravel Projects_skulix_api_storage_app/public_6/Image-1.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10�\x0F[�S��\x11\0\0\0\x11\0\0\0@\0\0\0\0\0\0\0\0\0 \0\0\0�\0\0\0F__Laravel Projects_skulix_api_storage_app/public_11/Image-2.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10�\x0F[�bF�\x11\0\0\0\x11\0\0\0?\0\0\0\0\0\0\0\0\0 \0\0\0=\x01\0\0F__Laravel Projects_skulix_api_storage_app/public_9/Image-9.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10�\x0F[=a�5\x13\0\0\0\x13\0\0\05\0\0\0\0\0\0\0\0\0 \0\0\0�\x01\0\0F__Laravel Projects_skulix_api_storage_app_.gitignorePK\x01\x02\x03\x06-\0\b\b\0\0\x10�\x0F[��L*\e\0\0\0\e\0\0\0=\0\0\0\0\0\0\0\0\0 \0\0\0q\x02\0\0F__Laravel Projects_skulix_api_storage_app_private_.gitignorePK\x01\x02\x03\x06-\0\b\b\0\0\x10�\x0F[\0b�i\x1E\0\0\0\x1E\0\0\0@\0\0\0\0\0\0\0\0\0 \0\0\0\x17\x03\0\0F__Laravel Projects_skulix_api_storage_app_public_10_Image-2.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10�\x0F[��|�\x1E\0\0\0\x1E\0\0\0@\0\0\0\0\0\0\0\0\0 \0\0\0�\x03\0\0F__Laravel Projects_skulix_api_storage_app_public_11_Image-2.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10�\x0F[��2E\x1D\0\0\0\x1D\0\0\0?\0\0\0\0\0\0\0\0\0 \0\0\0o\x04\0\0F__Laravel Projects_skulix_api_storage_app_public_2_Image-1.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10�\x0F[�\0\x04�\x1D\0\0\0\x1D\0\0\0?\0\0\0\0\0\0\0\0\0 \0\0\0\x19\x05\0\0F__Laravel Projects_skulix_api_storage_app_public_3_Image-2.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10�\x0F[t|��\x1D\0\0\0\x1D\0\0\0?\0\0\0\0\0\0\0\0\0 \0\0\0�\x05\0\0F__Laravel Projects_skulix_api_storage_app_public_4_Image-1.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10�\x0F[!��\x7F\x1D\0\0\0\x1D\0\0\0?\0\0\0\0\0\0\0\0\0 \0\0\0m\x06\0\0F__Laravel Projects_skulix_api_storage_app_public_5_Image-2.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10�\x0F[?ɋ�\x1D\0\0\0\x1D\0\0\0?\0\0\0\0\0\0\0\0\0 \0\0\0\x17\a\0\0F__Laravel Projects_skulix_api_storage_app_public_6_Image-1.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10�\x0F[jj�\x1F\x1D\0\0\0\x1D\0\0\0?\0\0\0\0\0\0\0\0\0 \0\0\0�\a\0\0F__Laravel Projects_skulix_api_storage_app_public_7_Image-2.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10�\x0F[N�\x1DO\x1D\0\0\0\x1D\0\0\0?\0\0\0\0\0\0\0\0\0 \0\0\0k\b\0\0F__Laravel Projects_skulix_api_storage_app_public_8_Image-9.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10�\x0F[�W��\x1D\0\0\0\x1D\0\0\0?\0\0\0\0\0\0\0\0\0 \0\0\0\x15\t\0\0F__Laravel Projects_skulix_api_storage_app_public_9_Image-9.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10�\x0F[S\x14�\x05;\0\0\0;\0\0\0]\0\0\0\0\0\0\0\0\0 \0\0\0�\t\0\0F__Laravel Projects_skulix_api_storage_app_public_backup_skulix_backup_db_20250815_232921.sqlPK\x05\x06\0\0\0\0\x10\0\x10\0�\x06\0\0�\n\0\0\0\0"
+              example: "PK\x03\x04-\0\b\b\0\0\x10 \x0F[\0\0\0\0        ?\0\x18\0F__Laravel Projects_skulix_api_storage_app/public_6/Image-1.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0media/Image-1.jpgPK\a\b\x0E)6 \x11\0\0\0\0\0\0\0\x11\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10 \x0F[\0\0\0\0        @\0\x18\0F__Laravel Projects_skulix_api_storage_app/public_11/Image-2.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0media/Image-2.jpgPK\a\b S  \x11\0\0\0\0\0\0\0\x11\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10 \x0F[\0\0\0\0        ?\0\x18\0F__Laravel Projects_skulix_api_storage_app/public_9/Image-9.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0media/Image-9.jpgPK\a\b bF \x11\0\0\0\0\0\0\0\x11\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10 \x0F[\0\0\0\0        5\0\x18\0F__Laravel Projects_skulix_api_storage_app_.gitignore\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\.gitignorePK\a\b=a 5\x13\0\0\0\0\0\0\0\x13\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10 \x0F[\0\0\0\0        =\0\x18\0F__Laravel Projects_skulix_api_storage_app_private_.gitignore\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\private\\.gitignorePK\a\b  L*\e\0\0\0\0\0\0\0\e\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10 \x0F[\0\0\0\0        @\0\x18\0F__Laravel Projects_skulix_api_storage_app_public_10_Image-2.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\public\\10\\Image-2.jpgPK\a\b\0b i\x1E\0\0\0\0\0\0\0\x1E\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10 \x0F[\0\0\0\0        @\0\x18\0F__Laravel Projects_skulix_api_storage_app_public_11_Image-2.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\public\\11\\Image-2.jpgPK\a\b  | \x1E\0\0\0\0\0\0\0\x1E\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10 \x0F[\0\0\0\0        ?\0\x18\0F__Laravel Projects_skulix_api_storage_app_public_2_Image-1.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\public\\2\\Image-1.jpgPK\a\b  2E\x1D\0\0\0\0\0\0\0\x1D\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10 \x0F[\0\0\0\0        ?\0\x18\0F__Laravel Projects_skulix_api_storage_app_public_3_Image-2.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\public\\3\\Image-2.jpgPK\a\b \0\x04 \x1D\0\0\0\0\0\0\0\x1D\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10 \x0F[\0\0\0\0        ?\0\x18\0F__Laravel Projects_skulix_api_storage_app_public_4_Image-1.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\public\\4\\Image-1.jpgPK\a\bt|  \x1D\0\0\0\0\0\0\0\x1D\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10 \x0F[\0\0\0\0        ?\0\x18\0F__Laravel Projects_skulix_api_storage_app_public_5_Image-2.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\public\\5\\Image-2.jpgPK\a\b!  \x7F\x1D\0\0\0\0\0\0\0\x1D\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10 \x0F[\0\0\0\0        ?\0\x18\0F__Laravel Projects_skulix_api_storage_app_public_6_Image-1.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\public\\6\\Image-1.jpgPK\a\b?ɋ \x1D\0\0\0\0\0\0\0\x1D\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10 \x0F[\0\0\0\0        ?\0\x18\0F__Laravel Projects_skulix_api_storage_app_public_7_Image-2.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\public\\7\\Image-2.jpgPK\a\bjj \x1F\x1D\0\0\0\0\0\0\0\x1D\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10 \x0F[\0\0\0\0        ?\0\x18\0F__Laravel Projects_skulix_api_storage_app_public_8_Image-9.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\public\\8\\Image-9.jpgPK\a\bN \x1DO\x1D\0\0\0\0\0\0\0\x1D\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10 \x0F[\0\0\0\0        ?\0\x18\0F__Laravel Projects_skulix_api_storage_app_public_9_Image-9.jpg\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\public\\9\\Image-9.jpgPK\a\b W  \x1D\0\0\0\0\0\0\0\x1D\0\0\0\0\0\0\0PK\x03\x04-\0\b\b\0\0\x10 \x0F[\0\0\0\0        ]\0\x18\0F__Laravel Projects_skulix_api_storage_app_public_backup_skulix_backup_db_20250815_232921.sql\x01\0\x10\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0SV\0\0storage/\\public\\backup\\skulix_backup_db_20250815_232921.sqlPK\a\bS\x14 \x05;\0\0\0\0\0\0\0;\0\0\0\0\0\0\0PK\x01\x02\x03\x06-\0\b\b\0\0\x10 \x0F[\x0E)6 \x11\0\0\0\x11\0\0\0?\0\0\0\0\0\0\0\0\0 \0\0\0\0\0\0\0F__Laravel Projects_skulix_api_storage_app/public_6/Image-1.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10 \x0F[ S  \x11\0\0\0\x11\0\0\0@\0\0\0\0\0\0\0\0\0 \0\0\0 \0\0\0F__Laravel Projects_skulix_api_storage_app/public_11/Image-2.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10 \x0F[ bF \x11\0\0\0\x11\0\0\0?\0\0\0\0\0\0\0\0\0 \0\0\0=\x01\0\0F__Laravel Projects_skulix_api_storage_app/public_9/Image-9.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10 \x0F[=a 5\x13\0\0\0\x13\0\0\05\0\0\0\0\0\0\0\0\0 \0\0\0 \x01\0\0F__Laravel Projects_skulix_api_storage_app_.gitignorePK\x01\x02\x03\x06-\0\b\b\0\0\x10 \x0F[  L*\e\0\0\0\e\0\0\0=\0\0\0\0\0\0\0\0\0 \0\0\0q\x02\0\0F__Laravel Projects_skulix_api_storage_app_private_.gitignorePK\x01\x02\x03\x06-\0\b\b\0\0\x10 \x0F[\0b i\x1E\0\0\0\x1E\0\0\0@\0\0\0\0\0\0\0\0\0 \0\0\0\x17\x03\0\0F__Laravel Projects_skulix_api_storage_app_public_10_Image-2.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10 \x0F[  | \x1E\0\0\0\x1E\0\0\0@\0\0\0\0\0\0\0\0\0 \0\0\0 \x03\0\0F__Laravel Projects_skulix_api_storage_app_public_11_Image-2.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10 \x0F[  2E\x1D\0\0\0\x1D\0\0\0?\0\0\0\0\0\0\0\0\0 \0\0\0o\x04\0\0F__Laravel Projects_skulix_api_storage_app_public_2_Image-1.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10 \x0F[ \0\x04 \x1D\0\0\0\x1D\0\0\0?\0\0\0\0\0\0\0\0\0 \0\0\0\x19\x05\0\0F__Laravel Projects_skulix_api_storage_app_public_3_Image-2.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10 \x0F[t|  \x1D\0\0\0\x1D\0\0\0?\0\0\0\0\0\0\0\0\0 \0\0\0 \x05\0\0F__Laravel Projects_skulix_api_storage_app_public_4_Image-1.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10 \x0F[!  \x7F\x1D\0\0\0\x1D\0\0\0?\0\0\0\0\0\0\0\0\0 \0\0\0m\x06\0\0F__Laravel Projects_skulix_api_storage_app_public_5_Image-2.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10 \x0F[?ɋ \x1D\0\0\0\x1D\0\0\0?\0\0\0\0\0\0\0\0\0 \0\0\0\x17\a\0\0F__Laravel Projects_skulix_api_storage_app_public_6_Image-1.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10 \x0F[jj \x1F\x1D\0\0\0\x1D\0\0\0?\0\0\0\0\0\0\0\0\0 \0\0\0 \a\0\0F__Laravel Projects_skulix_api_storage_app_public_7_Image-2.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10 \x0F[N \x1DO\x1D\0\0\0\x1D\0\0\0?\0\0\0\0\0\0\0\0\0 \0\0\0k\b\0\0F__Laravel Projects_skulix_api_storage_app_public_8_Image-9.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10 \x0F[ W  \x1D\0\0\0\x1D\0\0\0?\0\0\0\0\0\0\0\0\0 \0\0\0\x15\t\0\0F__Laravel Projects_skulix_api_storage_app_public_9_Image-9.jpgPK\x01\x02\x03\x06-\0\b\b\0\0\x10 \x0F[S\x14 \x05;\0\0\0;\0\0\0]\0\0\0\0\0\0\0\0\0 \0\0\0 \t\0\0F__Laravel Projects_skulix_api_storage_app_public_backup_skulix_backup_db_20250815_232921.sqlPK\x05\x06\0\0\0\0\x10\0\x10\0 \x06\0\0 \n\0\0\0\0"
   /api/superadmin/site-settings:
     post:
       tags:
@@ -3914,7 +3915,7 @@ paths:
                   example: '1'
                 name:
                   type: string
-                  example: Monthly Fees
+                  example: Previous Dues
                 nepali_heading:
                   type: string
                   example: Transportation Fees
@@ -11107,6 +11108,50 @@ paths:
           description: Successful response
           content:
             application/json: {}
+  /api/admin/accounting/suppliers/{supplier_id}/pay-due:
+    post:
+      tags:
+        - Admin > Accounting > Supplier
+      summary: pay supplier due amount
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              example:
+                amount: 500
+                cash_bank_account_id: 1
+                payment_option_id: 2
+                date_bs: '2082-10-05'
+                date_ad: '2026-01-19'
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: Accept
+          in: header
+          schema:
+            type: string
+          example: application/json
+        - name: school-id
+          in: header
+          schema:
+            type: integer
+          example: '1'
+        - name: academic-session-id
+          in: header
+          schema:
+            type: integer
+          example: '1'
+        - name: supplier_id
+          in: path
+          schema:
+            type: string
+          required: true
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json: {}
   /api/admin/accounting/cash-bank-accounts:
     post:
       tags:
@@ -11194,7 +11239,7 @@ paths:
           in: query
           schema:
             type: string
-          example: bank
+          example: cash
       responses:
         '200':
           description: Successful response
@@ -11286,6 +11331,34 @@ paths:
           description: Successful response
           content:
             application/json: {}
+  /api/admin/accounting/cash-bank-account-statements/{id}:
+    get:
+      tags:
+        - Admin > Accounting > Cash Bank Account
+      summary: show cash bank account statement
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: Accept
+          in: header
+          schema:
+            type: string
+          example: application/json
+        - name: school-id
+          in: header
+          schema:
+            type: integer
+          example: '1'
+        - name: id
+          in: path
+          schema:
+            type: string
+          required: true
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json: {}
   /api/admin/accounting/financial-expenses:
     post:
       tags:
@@ -11302,12 +11375,12 @@ paths:
                 expense_date_bs: '2082-09-25'
                 expense_date_ad: '2026-01-09'
                 reference_no: EXP-2026-001
-                is_credit: false
+                paid_amount: 200
                 sub_total: 1000
                 non_taxable_total: 0
                 taxable_total: 1000
                 vat_amount: 130
-                grand_total: 1130
+                grand_total: 1230
                 note: Office stationery purchase
                 items:
                   - particulars: A4 Paper (Bundle)
@@ -11361,6 +11434,21 @@ paths:
           schema:
             type: integer
           example: '1'
+        - name: from_date
+          in: query
+          schema:
+            type: string
+          example: '2026-01-09'
+        - name: to_date
+          in: query
+          schema:
+            type: string
+          example: '2026-01-09'
+        - name: search_keyword
+          in: query
+          schema:
+            type: string
+          example: EXP-20260109-1
       responses:
         '200':
           description: Successful response
@@ -11394,6 +11482,116 @@ paths:
           schema:
             type: string
           required: true
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json: {}
+  /api/admin/get-student-due-particulars:
+    get:
+      tags:
+        - Admin > Student Due Payment
+      summary: show due student particulars
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: Accept
+          in: header
+          schema:
+            type: string
+          example: application/json
+        - name: school-id
+          in: header
+          schema:
+            type: integer
+          example: '1'
+        - name: student_id
+          in: query
+          schema:
+            type: integer
+          example: '9'
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json: {}
+  /api/admin/student-due-payment:
+    post:
+      tags:
+        - Admin > Student Due Payment
+      summary: student due payment
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              example:
+                student_id: 9
+                class_id: 2
+                section_id: 1
+                payment_method_id: 3
+                invoice_no: INV-1001
+                paid_amount: 200
+                remarks: Due payment received
+                payment_date_ad: '2026-03-06'
+                payment_date_bs: '2082-11-23'
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: Accept
+          in: header
+          schema:
+            type: string
+          example: application/json
+        - name: school-id
+          in: header
+          schema:
+            type: integer
+          example: '1'
+        - name: academic-session-id
+          in: header
+          schema:
+            type: integer
+          example: '1'
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json: {}
+  /api/admin/student-due-payment-history:
+    get:
+      tags:
+        - Admin > Student Due Payment
+      summary: show due payment history
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: Accept
+          in: header
+          schema:
+            type: string
+          example: application/json
+        - name: school-id
+          in: header
+          schema:
+            type: integer
+          example: '1'
+        - name: pagination_limit
+          in: query
+          schema:
+            type: string
+        - name: class_id
+          in: query
+          schema:
+            type: string
+        - name: section_id
+          in: query
+          schema:
+            type: string
+        - name: student_id
+          in: query
+          schema:
+            type: string
       responses:
         '200':
           description: Successful response
